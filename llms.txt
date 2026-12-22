@@ -1,6 +1,6 @@
 # Physical: Activity Guidelines
 
-> Physical is an iPhone and Apple Watch fitness app that tracks the weekly exercise targets from the 2018 U.S. Physical Activity Guidelines, about 150 minutes of moderate aerobic activity and 2 strength days for adults, personalized by age, instead of step counts. It runs entirely on-device: no account, no ads, no analytics, no network calls.
+> Physical is an iPhone and Apple Watch fitness app that tracks the weekly exercise targets from the 2018 U.S. Physical Activity Guidelines, about 150 minutes of moderate aerobic activity and 2 strength days for adults, personalized by age, instead of step counts. No account, no ads, no analytics, and no developer server; data stays on the device and in the user's own iCloud account.
 
 ## What it does
 - Two weekly rings: aerobic minutes (vigorous minutes count double) and strength days. Any workout saved to Apple Health counts automatically.

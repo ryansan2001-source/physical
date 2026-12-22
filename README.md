@@ -8,7 +8,8 @@ plain static HTML (no Jekyll build; a `.nojekyll` file disables it).
 - `support/index.html` — support + FAQ (App Store **Support URL**)
 - `privacy/index.html` — privacy policy (App Store **Privacy Policy URL**)
 - `assets/styles.css` — shared, theme-aware styles (brand coral/teal palette)
-- `assets/screenshots/` — real screenshots go here; see the placeholder slots in `index.html`
+- `assets/screenshots/` — app screenshots (WebP, 640 px wide)
+- `assets/og.png` — link preview image; `assets/icon.png` — app icon; `assets/app-store.svg` — Apple's official badge
 
 ## Keeping the privacy policy in sync
 `privacy/index.html` mirrors the in-app policy, whose source of truth is

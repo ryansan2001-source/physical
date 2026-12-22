@@ -7,7 +7,7 @@
 <meta name="description" content="Hit the weekly exercise goals from the U.S. Physical Activity Guidelines: 150 aerobic minutes and 2 strength days. Track VO2 max, heart rate zones, and lifts.">
 <link rel="canonical" href="https://ryansan2001-source.github.io/physical/">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1a20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0a1720" media="(prefers-color-scheme: dark)">
 
 <!-- Open Graph / Facebook / iMessage -->
 <meta property="og:type" content="website">
@@ -15,187 +15,109 @@
 <meta property="og:title" content="Physical: Cardio, Strength &amp; VO2 Max Tracker for iPhone">
 <meta property="og:description" content="Weekly cardio and strength goals from the U.S. Physical Activity Guidelines, not step counts. VO2 max, heart rate zones, HIIT intervals, and a strength log for iPhone and Apple Watch. Private by design.">
 <meta property="og:url" content="https://ryansan2001-source.github.io/physical/">
-<meta property="og:image" content="https://ryansan2001-source.github.io/physical/assets/screenshots/dashboard.png">
-<meta property="og:image:alt" content="Physical dashboard showing weekly aerobic and strength rings">
+<meta property="og:image" content="https://ryansan2001-source.github.io/physical/assets/og.png">
+<meta property="og:image:alt" content="Physical app icon and Today screen beside the words Hit your weekly cardio and strength goals">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Physical: Cardio, Strength &amp; VO2 Max Tracker for iPhone">
 <meta name="twitter:description" content="Weekly cardio and strength goals from the U.S. Physical Activity Guidelines, not step counts. VO2 max, heart rate zones, HIIT intervals, and a strength log for iPhone and Apple Watch. Private by design.">
-<meta name="twitter:image" content="https://ryansan2001-source.github.io/physical/assets/screenshots/dashboard.png">
+<meta name="twitter:image" content="https://ryansan2001-source.github.io/physical/assets/og.png">
 
+<meta name="apple-itunes-app" content="app-id=6787523039">
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23F27057' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%232EAD9E' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 </head>
 <body>
 
-<nav class="nav">
+<nav class="nav" aria-label="Main">
   <div class="container">
-    <a class="brand" href="./">
-      <svg class="rings" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#F27057" stroke-width="4"/><circle cx="16" cy="16" r="7" fill="none" stroke="#2EAD9E" stroke-width="4"/></svg>
-      Physical
-    </a>
+    <a class="brand" href="./"><img src="./assets/icon.png" width="32" height="32" alt="">Physical</a>
     <div class="nav-links">
-      <a href="#features">Features</a>
-      <a href="support/">Support</a>
-      <a href="privacy/">Privacy</a>
+      <a class="wide" href="#features">Features</a>
+      <a class="wide" href="#pricing">Pricing</a>
+      <a href="./support/">Support</a>
+      <a href="./privacy/">Privacy</a>
     </div>
   </div>
 </nav>
 
+<main>
 <header class="hero">
   <div class="container">
-    <svg class="rings-lg" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#F27057" stroke-width="3.4"/><circle cx="16" cy="16" r="7" fill="none" stroke="#2EAD9E" stroke-width="3.4"/></svg>
-    <h1>Physical</h1>
-    <p class="tagline">Hit your weekly activity goal.</p>
-    <p class="pitch">Track the aerobic minutes and strength days that actually move your health, based on the U.S. Physical Activity Guidelines, not an arbitrary step count. See your VO2 max and heart rate zones, log every lift, and keep everything on your device or in your own iCloud account.</p>
-    <div class="badge-row">
-      <a class="appstore-badge" href="https://apps.apple.com/us/app/physical-activity-guidelines/id6787523039" aria-label="Download Physical on the App Store">
-        <span aria-hidden="true"></span>
-        <span><small>Download on the</small><span class="big">App Store</span></span>
-      </a>
+    <div class="hero-text">
+      <h1>Hit your weekly cardio and strength goals</h1>
+      <p class="pitch">Physical tracks the aerobic minutes and strength days in the U.S. Physical Activity Guidelines, personalized to you. No step counts, no account, no ads.</p>
+      <a class="store" href="https://apps.apple.com/us/app/physical-activity-guidelines/id6787523039"><img src="assets/app-store.svg" width="180" height="60" alt="Download on the App Store"></a>
+      <p class="badge-note">Free for 7 days. For iPhone, with an Apple Watch app included.</p>
     </div>
-    <p class="badge-note">Requires iPhone. Apple Watch companion included.</p>
+    <div class="hero-phones">
+      <div class="phone back"><img src="assets/screenshots/history.webp" width="640" height="1391" alt=""></div>
+      <div class="phone front"><img src="assets/screenshots/dashboard.webp" width="640" height="1391" alt="Today screen with an aerobic ring at 77 of 150 minutes and a strength ring at 1 of 2 days"></div>
+    </div>
   </div>
 </header>
 
-<section id="features">
+<section class="goals">
   <div class="container">
-    <div class="section-head">
-      <h2>Real goals, no guesswork</h2>
-      <p>Your dashboard shows two rings, aerobic minutes and strength days, personalized to your age and health profile. Every walk, run, or lift you already log in Apple Health counts automatically.</p>
+    <h2>Two rings make a healthy week</h2>
+    <p class="sub">Every walk, run, or lift saved to Apple Health counts automatically.</p>
+    <div class="goal-grid">
+      <div class="goal"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" stroke="#F27057" stroke-dasharray="245.0 326.7" transform="rotate(-90 60 60)"/><text x="60" y="64">150</text><text x="60" y="81" class="s">minutes</text></svg><div><h3>Aerobic minutes</h3><p>Brisk walks, runs, rides, and swims all count. Vigorous minutes count double, just like in the guidelines.</p></div></div>
+      <div class="goal"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" stroke="#2EAD9E" stroke-dasharray="163.4 326.7" transform="rotate(-90 60 60)"/><text x="60" y="64">2</text><text x="60" y="81" class="s">days</text></svg><div><h3>Strength days</h3><p>Work your major muscle groups twice a week. Log it in Physical or in any app that saves to Apple Health.</p></div></div>
     </div>
-    <div class="grid">
-      <div class="card">
-        <div class="ic" aria-hidden="true">🎯</div>
-        <h3>Guideline-based targets</h3>
-        <p>Weekly aerobic and strength goals drawn from the 2018 U.S. Physical Activity Guidelines, tailored to you, not a generic "10k steps."</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🩺</div>
-        <h3>Vitals</h3>
-        <p>See your VO2 max, leg strength, and waist-to-height ratio, with zones from population research that show what to work on first. No leg press? Your squat or deadlift works too. Log weight, waist, and hips straight to Apple Health.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🧭</div>
-        <h3>Coach mode</h3>
-        <p>Pick a goal (cardio endurance, lifting heavier, VO2 max, or your lowest vital) and get a weekly training plan: 4x4 HIIT intervals, easy zone 2 cardio, or an extra strength day, with suggested weights and interval cues on Apple Watch. It suggests an easier day when your sleep and heart rate point to low recovery.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">📱</div>
-        <h3>Widget, complication &amp; Smart Stack</h3>
-        <p>A Home Screen widget and an Apple Watch complication show your rings at a glance, and they appear in the Smart Stack while you work out.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🏝️</div>
-        <h3>Live Activity &amp; Dynamic Island</h3>
-        <p>During a workout, your live heart rate and intensity zone track right on the Lock Screen and Dynamic Island.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">❤️</div>
-        <h3>Live heart-rate zones</h3>
-        <p>Color-coded light, moderate (the zone 2 range), vigorous, and max intensity during workouts on iPhone and Apple Watch, so you know when you're working hard enough.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🗣️</div>
-        <h3>Ask Siri</h3>
-        <p>"Hey Siri, let's get Physical" starts a workout or a saved routine. Ask "What's my VO2 max in Physical?" or "What's my plan in Physical?" and get an answer without opening the app. Works with Shortcuts and Spotlight too.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">⚡</div>
-        <h3>Start in one press</h3>
-        <p>Use the Action Button on iPhone or Apple Watch, or touch and hold the app icon for quick actions, to jump straight into a run, a walk, or a strength session.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🏁</div>
-        <h3>Set a workout goal</h3>
-        <p>Aim for a time, a calorie burn, or a distance. Your Apple Watch buzzes at the halfway point and the finish, so you can stop watching the numbers.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🗺️</div>
-        <h3>Outdoor GPS</h3>
-        <p>Outdoor walks, runs, hikes, and rides on Apple Watch track live distance and pace and map your route, right alongside your heart-rate zones.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🎵</div>
-        <h3>Music, without leaving</h3>
-        <p>Play, pause, and skip your music right from the workout screen. Works with your own library or Apple Music. No subscription required.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🏋️</div>
-        <h3>Strength logging</h3>
-        <p>Log strength sessions on iPhone or Apple Watch with muscle-group coverage and weekly sets by movement: push, pull, squat, and hinge. Add your own exercises, mark warm-ups and drop sets, time planks and carries, and keep notes. Start from a ready-made full-body plan in one tap.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">💪</div>
-        <h3>Rate your effort</h3>
-        <p>Rate how hard a workout felt from 1 to 10 on iPhone or Apple Watch, saved to Apple Health. After an all-out session, Coach holds your weights steady.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">☁️</div>
-        <h3>Backs up to iCloud</h3>
-        <p>Your saved strength templates, custom exercises, and profile back up to your iCloud account, so they survive a reinstall and stay in sync across your devices.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">📤</div>
-        <h3>Share your week</h3>
-        <p>Turn your two rings into a clean image you can post anywhere, and export your logged workouts to CSV anytime, so your data is always yours.</p>
-      </div>
-      <div class="card">
-        <div class="ic" aria-hidden="true">🔒</div>
-        <h3>Private by design</h3>
-        <p>No account, no analytics, no network calls. Your health data stays in Apple Health, and your backups stay in your own iCloud account. Nothing is sent to us.</p>
-      </div>
+    <p class="fine">Targets shown are for most adults. Yours adjust to your age and health profile.</p>
+  </div>
+</section>
+
+<section id="features" class="rows">
+  <div class="container">
+    <div class="row">
+      <div class="row-text"><h2>Know the numbers that matter</h2><p>Vitals tracks three markers linked to a longer, healthier life: VO2 max, leg strength, and waist compared with height. Zones from population research show what to work on first.</p><ul><li>VO2 max comes from your Apple Watch</li><li>No leg press? A squat or deadlift works too</li><li>Log weight, waist, and hips to Apple Health</li></ul></div>
+      <div class="row-shot"><div class="phone "><img src="assets/screenshots/vitals.webp" width="640" height="1391" alt="Vitals screen showing a VO2 max of 43 in the Fair zone" loading="lazy"></div></div>
+    </div>
+    <div class="row">
+      <div class="row-text"><h2>A weekly plan, if you want one</h2><p>Turn on Coach, pick a goal, and get a week built around it: 4x4 HIIT intervals, easy zone 2 cardio, and strength days with suggested weights.</p><ul><li>Goals for endurance, strength, VO2 max, or your lowest vital</li><li>Send interval workouts to your Apple Watch</li><li>Suggests an easier day when sleep and heart rate point to low recovery</li></ul></div>
+      <div class="row-shot"><div class="phone "><img src="assets/screenshots/coach.webp" width="640" height="1391" alt="Coach weekly plan with 4x4 intervals and easy cardio sessions" loading="lazy"></div></div>
+    </div>
+    <div class="row">
+      <div class="row-text"><h2>Log every set your way</h2><p>Start from a ready-made full-body plan or your own routine, on iPhone or Apple Watch. See which muscles you've covered and your weekly push, pull, squat, and hinge sets.</p><ul><li>Add your own exercises and notes</li><li>Mark warm-ups and drop sets</li><li>Time planks and carries</li></ul></div>
+      <div class="row-shot"><div class="phone "><img src="assets/screenshots/strength.webp" width="640" height="1391" alt="Strength log with a warm-up set, working sets, and a drop set" loading="lazy"></div></div>
+    </div>
+    <div class="row">
+      <div class="row-text"><h2>See your weeks add up</h2><p>Charts show your aerobic minutes, heart rate zones, and strength days against your weekly targets, by day, week, month, or year.</p><ul><li>Rate each workout's effort from 1 to 10</li><li>Share your rings as an image</li><li>Export your workouts to CSV anytime</li></ul></div>
+      <div class="row-shot"><div class="phone "><img src="assets/screenshots/history.webp" width="640" height="1391" alt="History charts of weekly aerobic minutes and time in heart rate zones" loading="lazy"></div></div>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section class="v16">
   <div class="container">
-    <div class="section-head">
-      <h2>How it works</h2>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Set your profile</h3>
-        <p>A few details (age, sex, height and weight) personalize your weekly guideline targets.</p>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>Just live your week</h3>
-        <p>Walks, runs, and lifts you log in Apple Health count automatically. Log strength right in the app.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>Close your rings</h3>
-        <p>Watch your aerobic and strength rings fill, with smart weekly reminders that adapt to how close you are.</p>
-      </div>
-    </div>
+    <h2>What version 1.6 adds</h2>
+    <div class="v-grid"><div><h3>Rate your effort</h3><p>Score a workout from 1 to 10 on iPhone or Apple Watch.</p></div><div><h3>Custom exercises</h3><p>Plus warm-ups, drop sets, timed sets, and notes.</p></div><div><h3>Recovery-aware Coach</h3><p>Easier days when sleep and heart rate say so.</p></div><div><h3>Free-weight leg strength</h3><p>Use a squat or deadlift instead of a leg press.</p></div></div>
   </div>
 </section>
 
-<section id="screenshots">
+<section>
   <div class="container">
-    <div class="section-head">
-      <h2>See it in action</h2>
-      <p>Your week at a glance, from guideline targets and Vitals to every logged set.</p>
-    </div>
-    <div class="shots">
-      <figure class="shot"><img src="assets/screenshots/dashboard.png" alt="Physical dashboard showing weekly aerobic and strength rings" loading="lazy"><figcaption>Your weekly rings</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshots/vitals.png" alt="Vitals screen showing VO2 max and leg press zones" loading="lazy"><figcaption>Your Vitals</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshots/strength.png" alt="Logging a strength workout set by set" loading="lazy"><figcaption>Log every set</figcaption></figure>
-      <figure class="shot"><img src="assets/screenshots/history.png" alt="History charts with weekly target lines" loading="lazy"><figcaption>Progress over time</figcaption></figure>
-    </div>
+    <h2>Also in Physical</h2>
+    <div class="more"><div><h3>Live heart rate zones</h3><p>Light, moderate (the zone 2 range), vigorous, and max, color-coded on iPhone and Apple Watch while you work out.</p></div><div><h3>Outdoor GPS</h3><p>Apple Watch tracks distance, pace, and your route on walks, runs, hikes, and rides.</p></div><div><h3>Workout goals</h3><p>Aim for a time, distance, or calorie burn. Your Watch buzzes at halfway and at the finish.</p></div><div><h3>Ask Siri</h3><p>Say “Hey Siri, let's get Physical” to start, or ask “What's my VO2 max in Physical?”</p></div><div><h3>Start in one press</h3><p>Use the Action Button, or touch and hold the app icon, to start a run, walk, or strength session.</p></div><div><h3>Lock Screen and Dynamic Island</h3><p>See your live heart rate and zone during a workout without unlocking your iPhone.</p></div><div><h3>Widgets and complications</h3><p>Your rings on the Home Screen, your watch face, and in the Smart Stack.</p></div><div><h3>Music controls</h3><p>Play, pause, and skip songs in the Music app from the workout screen.</p></div><div><h3>iCloud backup</h3><p>Your routines, custom exercises, and profile come back after a reinstall and sync across your devices.</p></div></div>
   </div>
 </section>
 
-<section class="alt" id="pricing">
+<section class="private">
   <div class="container">
-    <div class="section-head">
-      <h2>Simple, honest pricing</h2>
-      <p>Try everything free for 7 days. Then pick whatever fits how you use the app.</p>
-    </div>
+    <h2>We never see your data</h2>
+    <p>There's no account, no analytics, and no server of ours to send anything to. Your workouts live in Apple Health, and your backup stays in your own iCloud account.</p>
+    <a href="privacy/">Read the privacy policy</a>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <h2>Simple pricing</h2>
+    <p class="sub">Try everything free for 7 days, then pick what suits you.</p>
     <div class="price-grid">
       <div class="price-card">
         <h3>Monthly</h3>
@@ -220,37 +142,51 @@
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="alt">
   <div class="container">
-    <div class="section-head">
-      <h2>Questions, answered</h2>
-    </div>
+    <h2>Questions, answered</h2>
     <div class="faq">
-      <h3>How much exercise do adults need each week?</h3>
-      <p>The 2018 U.S. Physical Activity Guidelines recommend that adults get 150 to 300 minutes of moderate aerobic activity a week (or 75 to 150 minutes of vigorous activity, or a mix), plus muscle-strengthening activity on 2 or more days. Physical turns this into two weekly rings, aerobic minutes and strength days, personalized to your age, and counts vigorous minutes double, just like the guidelines.</p>
-      <h3>What is a good VO2 max?</h3>
-      <p>It depends on your age and sex. Physical ranks your VO2 max into four zones (Excellent, Good, Fair, Needs work) from population research. For example, for women aged 40 to 59, 46 or higher ranks Excellent and under 30 ranks Needs work. VO2 max comes from the Cardio Fitness estimates Apple Watch records during outdoor walks, runs, and hikes.</p>
-      <h3>How can I raise my VO2 max?</h3>
-      <p>Hard intervals raise VO2 max fastest. Turn on Coach mode, pick the VO2 max goal, and Physical plans 4x4 interval sessions (four rounds of 4 hard minutes with 3 easy minutes between) with a heart rate range for the hard parts, and can send them to your Apple Watch.</p>
-      <h3>Does Physical work without an Apple Watch?</h3>
-      <p>Yes. Physical counts any workout saved to Apple Health, including from iPhone and other apps, and you can log strength training right on iPhone. An Apple Watch adds live heart rate zones, outdoor GPS, and the VO2 max estimates that Vitals uses.</p>
-      <h3>How much does Physical cost?</h3>
-      <p>Physical is free for 7 days. After that, it&#x27;s $2.99 a month or $19.99 a year (both with the 7-day free trial), or a one-time $34.99 lifetime unlock with no subscription. Prices are in US dollars and vary by country.</p>
-      <h3>How is Physical different from a step counter?</h3>
-      <p>Step goals like 10,000 steps aren&#x27;t what the health guidelines measure. Physical tracks the weekly aerobic minutes and strength days the U.S. Physical Activity Guidelines recommend, so walking, running, cycling, swimming, HIIT, and lifting all count toward the goals research links to a longer, healthier life.</p>
+      <details>
+        <summary><h3>How much exercise do adults need each week?</h3></summary>
+        <p>The 2018 U.S. Physical Activity Guidelines recommend that adults get 150 to 300 minutes of moderate aerobic activity a week (or 75 to 150 minutes of vigorous activity, or a mix), plus muscle-strengthening activity on 2 or more days. Physical turns this into two weekly rings, aerobic minutes and strength days, personalized to your age, and counts vigorous minutes double, just like the guidelines.</p>
+      </details>
+      <details>
+        <summary><h3>What is a good VO2 max?</h3></summary>
+        <p>It depends on your age and sex. Physical ranks your VO2 max into four zones (Excellent, Good, Fair, Needs work) from population research. For example, for women aged 40 to 59, 46 or higher ranks Excellent and under 30 ranks Needs work. VO2 max comes from the Cardio Fitness estimates Apple Watch records during outdoor walks, runs, and hikes.</p>
+      </details>
+      <details>
+        <summary><h3>How can I raise my VO2 max?</h3></summary>
+        <p>Hard intervals raise VO2 max fastest. Turn on Coach mode, pick the VO2 max goal, and Physical plans 4x4 interval sessions (four rounds of 4 hard minutes with 3 easy minutes between) with a heart rate range for the hard parts, and can send them to your Apple Watch.</p>
+      </details>
+      <details>
+        <summary><h3>Does Physical work without an Apple Watch?</h3></summary>
+        <p>Yes. Physical counts any workout saved to Apple Health, including from iPhone and other apps, and you can log strength training right on iPhone. An Apple Watch adds live heart rate zones, outdoor GPS, and the VO2 max estimates that Vitals uses.</p>
+      </details>
+      <details>
+        <summary><h3>How much does Physical cost?</h3></summary>
+        <p>Physical is free for 7 days. After that, it&#x27;s $2.99 a month or $19.99 a year (both with the 7-day free trial), or a one-time $34.99 lifetime unlock with no subscription. Prices are in US dollars and vary by country.</p>
+      </details>
+      <details>
+        <summary><h3>How is Physical different from a step counter?</h3></summary>
+        <p>Step goals like 10,000 steps aren&#x27;t what the health guidelines measure. Physical tracks the weekly aerobic minutes and strength days the U.S. Physical Activity Guidelines recommend, so walking, running, cycling, swimming, HIIT, and lifting all count toward the goals research links to a longer, healthier life.</p>
+      </details>
     </div>
-    <p class="price-foot">More answers on the <a href="support/">Support page</a>.</p>
+    <p class="fine">More answers on the <a href="support/">Support page</a>.</p>
   </div>
 </section>
+</main>
 
 <footer>
-  <div>
-    <a href="./">Home</a>
-    <a href="support/">Support</a>
-    <a href="privacy/">Privacy</a>
-    <a href="mailto:developer.ryan.mcgee@icloud.com">Contact</a>
+  <div class="container">
+    <a class="brand" href="./"><img src="./assets/icon.png" width="32" height="32" alt="">Physical</a>
+    <div class="foot-links">
+      <a href="./">Home</a>
+      <a href="./support/">Support</a>
+      <a href="./privacy/">Privacy</a>
+      <a href="mailto:developer.ryan.mcgee@icloud.com">Contact</a>
+    </div>
+    <p class="copyright">© 2026 Ryan McGee. All rights reserved. Apple, Apple Watch, iPhone, and App Store are trademarks of Apple Inc.</p>
   </div>
-  <div class="copyright">© 2026 Ryan McGee. All rights reserved.</div>
 </footer>
 
 <script type="application/ld+json">
@@ -277,7 +213,7 @@
     "Reads workouts from Apple Health; exports to CSV",
     "No account, no ads, no analytics"
   ],
-  "image": "https://ryansan2001-source.github.io/physical/assets/screenshots/dashboard.png",
+  "image": "https://ryansan2001-source.github.io/physical/assets/og.png",
   "author": {
     "@type": "Person",
     "name": "Ryan McGee"
