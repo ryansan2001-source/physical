@@ -1,6 +1,6 @@
 # Physical: Activity Guidelines
 
-> Physical is an iPhone and Apple Watch fitness app that tracks the weekly exercise targets from the 2018 U.S. Physical Activity Guidelines, about 150 minutes of moderate aerobic activity and 2 strength days for adults, personalized by age, instead of step counts. No account, no ads, no analytics, and no developer server; data stays on the device and in the user's own iCloud account.
+> Physical is an iPhone and Apple Watch fitness app that tracks the weekly exercise targets from the 2018 U.S. Physical Activity Guidelines, about 150 minutes of moderate aerobic activity and 2 strength days for adults, personalized by age, instead of step counts. No account, no ads, no analytics, and no developer server; health data and profile stay on the device and in Apple Health.
 
 ## What it does
 - Two weekly rings: aerobic minutes (vigorous minutes count double) and strength days. Any workout saved to Apple Health counts automatically.
@@ -11,7 +11,7 @@
 - Workout effort ratings from 1 to 10, saved to Apple Health.
 - Apple Watch outdoor GPS (distance, pace, route map), time/calorie/distance workout goals, music controls.
 - Siri ("Hey Siri, let's get Physical", "What's my VO2 max in Physical?", "What's my plan in Physical?"), Shortcuts, Action Button, widgets, complications.
-- CSV export, iCloud backup of routines, custom exercises, and profile, shareable weekly image.
+- CSV export, iCloud backup of routines and custom exercises, shareable weekly image.
 
 ## Pricing (US dollars; local prices vary)
 - 7-day free trial, then $2.99/month or $19.99/year, or a one-time $34.99 lifetime unlock.
